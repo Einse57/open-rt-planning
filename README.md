@@ -1,4 +1,4 @@
-# open-rt-planning-onemkl
+# open-rt-planning
 
 These are CPU measurements (Intel Xeon and Core Ultra) of open, commercially licensed radiotherapy planning tools: the MCsquare proton Monte Carlo engine, pyRadPlan photon IMRT fluence optimisation, open QP solvers, and Intel oneMKL sparse products inside pyRadPlan. I wanted to know whether an all-open stack is usable at research scale on one CPU, and where the time goes.
 
