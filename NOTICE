@@ -1,0 +1,30 @@
+open-rt-planning-onemkl
+Copyright 2026 Andrew F. Lamkin
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). This repository
+contains only original scripts. It does not include source code or data from the
+projects below; they are fetched or installed separately and stay under their own licences.
+
+MCsquare: fast Monte Carlo dose engine for proton therapy
+  https://gitlab.com/openmcsquare/MCsquare (commit 85bf2911ddadbb40bd41b1a18b4b247536bb33ab)
+  Apache License 2.0. Developed by Kevin Souris, UCLouvain, in collaboration with IBA s.a.
+  Each use of this software must be attributed to Université catholique de Louvain
+  (UCLouvain, Louvain-la-Neuve, Belgium).
+  scripts/build_mcsquare.sh fetches it and port/cilk2c.py converts its Cilk Plus array
+  notation to plain C locally. The converted source is not distributed here.
+
+pyRadPlan: https://github.com/e0404/pyRadPlan (BSD 3-Clause, Copyright (c) 2024-2026, DKFZ)
+ipax: https://github.com/wahln/ipax (Apache License 2.0, Copyright 2026 Niklas Wahl)
+Clarabel: https://github.com/oxfordcontrol/Clarabel.rs (Apache License 2.0)
+OSQP: https://github.com/osqp/osqp (Apache License 2.0)
+SCS: https://github.com/cvxgrp/scs (MIT)
+HiGHS: https://github.com/ERGO-Code/HiGHS (MIT)
+CVXPY: https://github.com/cvxpy/cvxpy (Apache License 2.0)
+sparse_dot_mkl: https://github.com/flatironinstitute/sparse_dot (MIT)
+Intel oneMKL (pip "mkl"/"mkl-devel"): Intel Simplified Software License
+PyTorch: https://github.com/pytorch/pytorch (BSD-style)
+
+TG119 phantom: C-shape test case from AAPM Task Group 119 (Ezzell et al., Med. Phys. 36(11):5359-5373, 2009,
+  doi:10.1118/1.3238104), used as the copy bundled with pyRadPlan (from matRad). It is a geometric
+  phantom, not patient data. The pyRadPlan/matRad copy is under matRad's BSD 3-Clause licence
+  (https://github.com/e0404/matRad/blob/master/LICENSE.md). Derived .npz files are not committed.

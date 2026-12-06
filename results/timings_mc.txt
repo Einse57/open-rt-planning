@@ -1,0 +1,6 @@
+gcc_r1 MC computation time: 67.749200 s  | load 8.53
+icx_r1 MC computation time: 49.911689 s  | load 9.82
+gcc_r2 MC computation time: 70.574022 s  | load 10.03
+icx_r2 MC computation time: 48.936651 s  | load 9.99
+gcc_r3 MC computation time: 69.638554 s  | load 9.83
+icx_r3 MC computation time: 49.915589 s  | load 9.94

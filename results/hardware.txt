@@ -1,0 +1,29 @@
+CPU(s):                                  8
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Xeon(R) Processor
+Thread(s) per core:                      1
+Socket(s):                               1
+Hypervisor vendor:                       KVM
+L3 cache:                                320 MiB (1 instance)
+               total        used        free      shared  buff/cache   available
+Mem:              15           5           3           0           7          10
+6.12.113+
+gcc (Debian 14.2.0-19) 14.2.0
+Intel(R) oneAPI DPC++/C++ Compiler 2025.3.1 (2025.3.1.20251023)
+Python 3.12.15
+clarabel                                 0.11.1
+cvxpy                                    1.9.4
+highspy                                  1.16.1
+ipax                                     0.13.0
+mkl                                      2026.2.2
+numpy                                    2.5.5
+osqp                                     1.1.3
+pyradplan                                0.10.1
+scipy                                    1.18.1
+scs                                      3.3.2
+simpleitk                                2.5.8
+sparse-dot-mkl                           0.9.10
+mkl                2026.2.2
+mkl-devel          2026.2.2
+mkl-include        2026.2.2
+mkl-static         2026.2.2

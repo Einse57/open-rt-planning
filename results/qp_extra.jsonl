@@ -1,0 +1,1 @@
+{"res": 10.0, "solver": "osqp", "nz": 15555, "rows_eq": 147, "rows_in": 13182, "nnz_constraints": 2556997, "t_build_qp": 0.07088862500677351, "t_setup": 5.652226570004132, "t_solve": 5.633244062992162, "iters": 125, "status": "solved", "obj": 7.000290285722817e-10, "obj_pyrad": 8.983580528365565e-07, "reported": 5.3518824598136035e-05}
